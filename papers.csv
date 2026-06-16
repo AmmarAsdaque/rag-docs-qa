@@ -1,0 +1,18 @@
+arxiv_id,short_name,title,year
+1301.3781,word2vec,Efficient Estimation of Word Representations in Vector Space,2013
+1406.2661,gan,Generative Adversarial Networks,2014
+1409.1556,vgg,Very Deep Convolutional Networks for Large-Scale Image Recognition,2014
+1409.3215,seq2seq,Sequence to Sequence Learning with Neural Networks,2014
+1412.6980,adam,Adam: A Method for Stochastic Optimization,2014
+1502.03167,batchnorm,Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift,2015
+1505.04597,unet,U-Net: Convolutional Networks for Biomedical Image Segmentation,2015
+1512.03385,resnet,Deep Residual Learning for Image Recognition,2015
+1607.06450,layernorm,Layer Normalization,2016
+1706.03762,transformer,Attention Is All You Need,2017
+1810.04805,bert,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,2018
+2005.11401,rag,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,2020
+2005.14165,gpt3,Language Models are Few-Shot Learners,2020
+2006.11239,ddpm,Denoising Diffusion Probabilistic Models,2020
+2010.11929,vit,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,2020
+2106.09685,lora,LoRA: Low-Rank Adaptation of Large Language Models,2021
+2201.11903,cot,Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,2022

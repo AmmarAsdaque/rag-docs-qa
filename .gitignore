@@ -1,0 +1,24 @@
+# --- arXiv PDFs: do NOT commit (mixed licenses). Fetch at ingest with the downloader. ---
+data/papers/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local vector store / artifacts (if running portable variants)
+.chroma/
+mlruns/
+mlartifacts/
+
+# Secrets & env
+.env
+*.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

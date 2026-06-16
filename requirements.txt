@@ -1,0 +1,12 @@
+# Dev / local convenience. On Databricks these are %pip-installed per notebook.
+# NOTE: pin databricks-vectorsearch < 0.74 — newer builds removed
+# VectorSearchIndex from databricks.vector_search.client, breaking databricks-langchain.
+databricks-vectorsearch<0.74
+databricks-langchain
+databricks-agents
+databricks-sdk
+mlflow[databricks]
+langchain
+langchain-core
+langchain-text-splitters
+pymupdf            # only for the PyMuPDF ingest variant (01_ingest_and_chunk_papers)
